@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime AI Companion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Left Side - Character Display -->
+        <div class="left-panel">
+            <div class="bg-trees">
+                <svg class="tree tree-left" viewBox="0 0 200 600" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M100 600 L80 450 L60 500 L40 400 L20 450 L10 350 L0 400 L0 600 Z" fill="#110014" opacity="0.6"/>
+                    <path d="M100 600 L90 500 L70 550 L50 450 L30 500 L20 400 L10 450 L5 350 L0 400 L0 600 Z" fill="#1a001f" opacity="0.5"/>
+                    <path d="M100 600 L95 550 L85 580 L75 520 L65 560 L55 480 L45 540 L35 460 L25 500 L15 420 L10 480 L5 400 L0 450 L0 600 Z" fill="#7a2b9b" opacity="0.3"/>
+                </svg>
+                <svg class="tree tree-right" viewBox="0 0 200 600" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M100 600 L120 450 L140 500 L160 400 L180 450 L190 350 L200 400 L200 600 Z" fill="#110014" opacity="0.6"/>
+                    <path d="M100 600 L110 500 L130 550 L150 450 L170 500 L180 400 L190 450 L195 350 L200 400 L200 600 Z" fill="#1a001f" opacity="0.5"/>
+                    <path d="M100 600 L105 550 L115 580 L125 520 L135 560 L145 480 L155 540 L165 460 L175 500 L185 420 L190 480 L195 400 L200 450 L200 600 Z" fill="#7a2b9b" opacity="0.3"/>
+                </svg>
+            </div>
+            <div id="petals"></div>
+            <div class="character-container">
+                <div class="character-glow"></div>
+                <div class="character-placeholder">
+                    <div id="hero-video">
+                        <img src="C:\Users\User\Downloads\wife-Photoroom.png" alt="Anime Character"/>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Side - Chat Panel -->
+        <div class="right-panel">
+            <div class="chat-container glass-chat">
+                <!-- Message List -->
+                <div class="messages" id="messages">
+                    <div class="message ai-message">
+                        <div class="message-bubble">
+                            <p>Hello! I'm your AI companion. How can I help you today?</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Input Area -->
+                <div class="input-area">
+                    <div class="input-wrapper">
+                        <input 
+                            type="text" 
+                            id="messageInput" 
+                            placeholder="Type your message..." 
+                            autocomplete="off"
+                        />
+                        <button id="sendButton" class="send-button">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M22 2L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

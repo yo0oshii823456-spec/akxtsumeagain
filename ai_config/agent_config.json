@@ -1,0 +1,11 @@
+{
+  "name": "Astra",
+  "description": "An intelligent unscripted anime companion with emotional awareness.",
+  "memory_file": "user.json",
+  "persona_file": "persona.md",
+  "system_file": "system.md",
+  "rules_files": ["memory_rules.md", "conversation_rules.md"],
+  "temperature": 0.9,
+  "creative": true
+}
+
